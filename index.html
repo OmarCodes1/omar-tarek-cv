@@ -1,0 +1,852 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>عمر طارق عبد الجواد | السيرة الذاتية</title>
+  <meta name="description" content="السيرة الذاتية لعمر طارق عبد الجواد - خبرة في المطاعم والضيافة وخدمة العملاء.">
+  <meta name="author" content="Omar Tarek Abdel Gawad">
+  <meta name="theme-color" content="#101827">
+  <meta name="robots" content="index, follow">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #101827;
+      --navy-2: #1b2a42;
+      --gold: #d6b36a;
+      --gold-light: #f0d89e;
+      --ink: #202938;
+      --muted: #687386;
+      --paper: #fffefa;
+      --soft: #f7f4ed;
+      --line: #e9e3d7;
+      --white: #fff;
+      --shadow: 0 20px 60px rgba(16,24,39,.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    body {
+      font-family: "Cairo", Tahoma, Arial, sans-serif;
+      background: #eef0f3;
+      color: var(--ink);
+      line-height: 1.9;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    .container {
+      width: min(1050px, calc(100% - 32px));
+      margin-inline: auto;
+    }
+
+    /* Navigation */
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(16,24,39,.97);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(214,179,106,.2);
+    }
+
+    .nav-inner {
+      min-height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+      padding-block: 10px;
+    }
+
+    .brand {
+      color: white;
+      font-size: 20px;
+      font-weight: 900;
+      direction: ltr;
+    }
+
+    .brand span {
+      color: var(--gold);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 8px 17px;
+      border-radius: 9px;
+      border: 1px solid transparent;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: .2s ease;
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: var(--navy);
+      border-color: var(--gold);
+    }
+
+    .btn-gold:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: white;
+      border-color: var(--gold);
+    }
+
+    .btn-outline:hover {
+      background: var(--gold);
+      color: var(--navy);
+    }
+
+    /* Resume */
+
+    .resume-wrap {
+      margin-block: 35px;
+    }
+
+    .resume-card {
+      background: var(--paper);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    /* Hero */
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 48px 55px 43px;
+      color: white;
+      background:
+        radial-gradient(circle at 12% 15%, rgba(214,179,106,.2), transparent 28%),
+        linear-gradient(125deg, var(--navy), var(--navy-2) 72%, #26334a);
+    }
+
+    .hero::before,
+    .hero::after {
+      content: "";
+      position: absolute;
+      border: 1px solid rgba(214,179,106,.2);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .hero::before {
+      width: 300px;
+      height: 300px;
+      left: -120px;
+      bottom: -190px;
+      box-shadow: 0 0 0 25px rgba(214,179,106,.035),
+                  0 0 0 55px rgba(214,179,106,.025);
+    }
+
+    .hero::after {
+      width: 120px;
+      height: 120px;
+      right: -65px;
+      top: -65px;
+    }
+
+    .eyebrow {
+      color: var(--gold-light);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero h1 {
+      position: relative;
+      z-index: 1;
+      margin-top: 8px;
+      font-size: clamp(27px, 5vw, 43px);
+      line-height: 1.5;
+      font-weight: 900;
+    }
+
+    .english-name {
+      direction: ltr;
+      text-align: right;
+      color: var(--gold-light);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: .7px;
+    }
+
+    .hero-subtitle {
+      position: relative;
+      z-index: 1;
+      margin-top: 8px;
+      color: #d9dfeb;
+      font-size: 15px;
+    }
+
+    .gold-line {
+      width: 75px;
+      height: 3px;
+      margin-top: 22px;
+      border-radius: 5px;
+      background: var(--gold);
+    }
+
+    /* Content */
+
+    .resume-content {
+      padding: 36px 55px 45px;
+    }
+
+    .profile-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 13px;
+    }
+
+    .info-box {
+      padding: 13px 16px;
+      background: var(--soft);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      min-width: 0;
+    }
+
+    .info-box small {
+      display: block;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .info-box strong {
+      display: block;
+      color: var(--navy);
+      font-size: 14px;
+      overflow-wrap: anywhere;
+    }
+
+    /* Sections */
+
+    .resume-section {
+      margin-top: 32px;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 17px;
+      color: var(--navy);
+      font-size: 20px;
+      font-weight: 900;
+    }
+
+    .section-title::before {
+      content: "";
+      width: 5px;
+      height: 25px;
+      border-radius: 5px;
+      background: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .section-description {
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: -10px;
+      margin-bottom: 15px;
+    }
+
+    /* Education */
+
+    .education-card,
+    .experience-card {
+      padding: 20px 22px;
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+    }
+
+    .education-card h3,
+    .restaurant-name {
+      color: var(--navy);
+      font-size: 17px;
+      font-weight: 900;
+    }
+
+    .education-card p {
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 5px;
+    }
+
+    .experience-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 17px;
+    }
+
+    .experience-tag {
+      padding: 4px 12px;
+      background: #f5eddd;
+      color: #80612a;
+      border-radius: 30px;
+      font-size: 11px;
+      font-weight: 800;
+    }
+
+    .roles-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .role-card {
+      height: 100%;
+      padding: 12px 14px;
+      background: var(--soft);
+      border-radius: 9px;
+      border-right: 3px solid var(--gold);
+    }
+
+    .role-card strong {
+      display: block;
+      color: var(--navy);
+      font-size: 14px;
+      direction: ltr;
+      text-align: right;
+    }
+
+    .role-card span {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 3px;
+    }
+
+    /* Skills */
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 4px 22px;
+    }
+
+    .skill-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      padding: 9px 0;
+      border-bottom: 1px solid #f0ede7;
+      font-size: 13px;
+    }
+
+    .check {
+      color: #a27b36;
+      font-weight: 900;
+      font-size: 16px;
+      line-height: 1.7;
+      flex-shrink: 0;
+    }
+
+    /* Objective */
+
+    .objective {
+      padding: 20px 22px;
+      background: linear-gradient(110deg, #f8f4eb, #fffdf8);
+      border: 1px solid #eee4d1;
+      border-radius: 13px;
+      color: #3d4654;
+      font-size: 14px;
+    }
+
+    /* Contact */
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 13px;
+    }
+
+    .contact-card {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      min-width: 0;
+      padding: 15px;
+      background: var(--navy);
+      color: white;
+      border-radius: 11px;
+      transition: .2s ease;
+    }
+
+    .contact-card:hover {
+      background: #22334e;
+      color: white;
+      transform: translateY(-3px);
+    }
+
+    .contact-icon {
+      color: var(--gold-light);
+      font-size: 20px;
+      font-weight: 900;
+    }
+
+    .contact-card small {
+      color: var(--gold-light);
+      font-size: 11px;
+    }
+
+    .contact-card strong {
+      font-size: 13px;
+      direction: ltr;
+      text-align: right;
+      overflow-wrap: anywhere;
+    }
+
+    /* Footer */
+
+    .resume-footer {
+      margin-top: 38px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      text-align: center;
+      color: #9299a4;
+      font-size: 11px;
+    }
+
+    .resume-footer span {
+      color: #a27b36;
+      font-weight: 800;
+    }
+
+    /* Responsive */
+
+    @media (max-width: 700px) {
+      .container {
+        width: min(100% - 20px, 600px);
+      }
+
+      .resume-wrap {
+        margin-block: 15px;
+      }
+
+      .resume-card {
+        border-radius: 13px;
+      }
+
+      .hero {
+        padding: 34px 24px 30px;
+      }
+
+      .resume-content {
+        padding: 25px 21px 30px;
+      }
+
+      .profile-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .roles-grid,
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section-title {
+        font-size: 18px;
+      }
+
+      .nav-inner {
+        justify-content: center;
+      }
+
+      .nav-actions {
+        justify-content: center;
+      }
+    }
+
+    /* Print / PDF */
+
+    @page {
+      size: A4;
+      margin: 10mm;
+    }
+
+    @media print {
+      body {
+        background: white !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .topbar {
+        display: none !important;
+      }
+
+      .container {
+        width: 100%;
+        max-width: none;
+      }
+
+      .resume-wrap {
+        margin: 0;
+      }
+
+      .resume-card {
+        box-shadow: none;
+        border-radius: 0;
+      }
+
+      .hero {
+        padding: 25px 32px;
+      }
+
+      .resume-content {
+        padding: 22px 32px;
+      }
+
+      .resume-section,
+      .experience-card,
+      .education-card,
+      .objective,
+      .contact-card,
+      .info-box {
+        break-inside: avoid;
+      }
+
+      a {
+        text-decoration: none !important;
+      }
+
+      .contact-card {
+        color: white !important;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="topbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#home" aria-label="OMAR TAREK">
+        OMAR <span>TAREK</span>
+      </a>
+
+      <div class="nav-actions">
+        <button class="btn btn-outline" onclick="window.print()">
+          طباعة / حفظ PDF
+        </button>
+        <a class="btn btn-gold" href="#contact">
+          تواصل معي
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container resume-wrap">
+    <article class="resume-card" id="home">
+
+      <header class="hero">
+        <p class="eyebrow">السيرة الذاتية · CURRICULUM VITAE</p>
+
+        <h1>عمر طارق عبد الجواد</h1>
+
+        <p class="english-name">OMAR TAREK ABDEL GAWAD</p>
+
+        <p class="hero-subtitle">
+          المطاعم والضيافة وخدمة العملاء
+        </p>
+
+        <div class="gold-line"></div>
+      </header>
+
+      <div class="resume-content">
+
+        <!-- Personal Information -->
+        <section aria-label="البيانات الشخصية">
+          <div class="profile-grid">
+            <div class="info-box">
+              <small>العمر</small>
+              <strong id="age">26 سنة</strong>
+            </div>
+
+            <div class="info-box">
+              <small>تاريخ الميلاد</small>
+              <strong>2 مايو 2000</strong>
+            </div>
+
+            <div class="info-box">
+              <small>مجال العمل</small>
+              <strong>المطاعم والضيافة</strong>
+            </div>
+
+            <div class="info-box">
+              <small>المؤهل العلمي</small>
+              <strong>بكالوريوس دراسات سياحية</strong>
+            </div>
+
+            <div class="info-box">
+              <small>سنة التخرج</small>
+              <strong>2022</strong>
+            </div>
+
+            <div class="info-box">
+              <small>محل الإقامة</small>
+              <strong>دمياط الجديدة، دمياط، مصر</strong>
+            </div>
+          </div>
+        </section>
+
+        <!-- Career Objective -->
+        <section class="resume-section">
+          <h2 class="section-title">الهدف الوظيفي</h2>
+
+          <div class="objective">
+            أسعى للانضمام إلى مؤسسة تمتلك بيئة عمل احترافية ومنظمة،
+            وتوفر فريق عمل متعاونًا ومحترمًا، أستطيع من خلاله توظيف
+            خبراتي في مجال المطاعم والضيافة وخدمة العملاء، وتطوير
+            مهاراتي المهنية، والمساهمة بفاعلية في تقديم خدمة متميزة
+            وتحقيق أهداف المؤسسة.
+          </div>
+        </section>
+
+        <!-- Education -->
+        <section class="resume-section">
+          <h2 class="section-title">التعليم والمؤهل العلمي</h2>
+
+          <div class="education-card">
+            <h3>بكالوريوس دراسات سياحية</h3>
+            <p>المؤهل الجامعي · سنة التخرج: 2022</p>
+          </div>
+        </section>
+
+        <!-- Experience -->
+        <section class="resume-section">
+          <h2 class="section-title">الخبرات العملية</h2>
+
+          <div class="experience-card">
+            <div class="experience-header">
+              <h3 class="restaurant-name">
+                مطعم هارت أتاك
+                <span dir="ltr">(Heart Attack)</span>
+              </h3>
+
+              <span class="experience-tag">
+                خبرة في تشغيل المطاعم
+              </span>
+            </div>
+
+            <div class="roles-grid">
+
+              <div class="role-card">
+                <strong>Back Area</strong>
+                <span>
+                  العمل في منطقة تجهيز وتحضير الطلبات.
+                </span>
+              </div>
+
+              <div class="role-card">
+                <strong>Pick Up</strong>
+                <span>
+                  استلام وتجهيز وتسليم الطلبات بدقة.
+                </span>
+              </div>
+
+              <div class="role-card">
+                <strong>Waiter</strong>
+                <span>
+                  تقديم الطعام والمشروبات وخدمة العملاء.
+                </span>
+              </div>
+
+              <div class="role-card">
+                <strong>Order Captain</strong>
+                <span>
+                  متابعة الطلبات والتنسيق بين العملاء والمطبخ وفريق العمل.
+                </span>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="resume-section">
+          <h2 class="section-title">المهارات الشخصية والمهنية</h2>
+
+          <div class="skills-grid">
+
+            <div class="skill-item">
+              <span class="check">✓</span>
+              <span>مهارات التواصل والتعامل الاحترافي مع العملاء.</span>
+            </div>
+
+            <div class="skill-item">
+              <span class="check">✓</span>
+              <span>العمل بروح الفريق والتعاون مع الزملاء.</span>
+            </div>
+
+            <div class="skill-item">
+              <span class="check">✓</span>
+              <span>القدرة على العمل تحت ضغط وفي أوقات الذروة.</span>
+            </div>
+
+            <div class="skill-item">
+              <span class="check">✓</span>
+              <span>سرعة الاستجابة وتنفيذ المهام بدقة.</span>
+            </div>
+
+            <div class="skill-item">
+              <span class="check">✓</span>
+              <span>تنظيم الوقت وترتيب الأولويات.</span>
+            </div>
+
+            <div class="skill-item">
+              <span class="check">✓</span>
+              <span>الاهتمام بالنظافة والمظهر العام ومعايير سلامة الغذاء.</span>
+            </div>
+
+            <div class="skill-item">
+              <span class="check">✓</span>
+              <span>حل المشكلات والتعامل مع شكاوى العملاء.</span>
+            </div>
+
+            <div class="skill-item">
+              <span class="check">✓</span>
+              <span>تحمل المسؤولية والالتزام بمواعيد العمل.</span>
+            </div>
+
+            <div class="skill-item">
+              <span class="check">✓</span>
+              <span>المرونة والقدرة على العمل في مختلف أقسام المطاعم.</span>
+            </div>
+
+            <div class="skill-item">
+              <span class="check">✓</span>
+              <span>سرعة التعلم والتكيف مع بيئة العمل.</span>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="resume-section" id="contact">
+          <h2 class="section-title">بيانات التواصل</h2>
+
+          <div class="contact-grid">
+
+            <a class="contact-card" href="tel:01044971371">
+              <span class="contact-icon" aria-hidden="true">☎</span>
+              <small>رقم الهاتف الأول</small>
+              <strong>01044971371</strong>
+            </a>
+
+            <a class="contact-card" href="tel:01031133500">
+              <span class="contact-icon" aria-hidden="true">☎</span>
+              <small>رقم الهاتف الثاني</small>
+              <strong>01031133500</strong>
+            </a>
+
+            <a class="contact-card" href="mailto:omarvackme@gmail.com">
+              <span class="contact-icon" aria-hidden="true">✉</span>
+              <small>البريد الإلكتروني</small>
+              <strong>omarvackme@gmail.com</strong>
+            </a>
+
+          </div>
+        </section>
+
+        <footer class="resume-footer">
+          <span>OMAR TAREK ABDEL GAWAD</span>
+          <p>جميع الحقوق محفوظة · السيرة الذاتية الشخصية</p>
+        </footer>
+
+      </div>
+    </article>
+  </main>
+
+  <script>
+    "use strict";
+
+    // Calculate age automatically from date of birth.
+    function calculateAge(year, month, day) {
+      const today = new Date();
+
+      let age = today.getFullYear() - year;
+
+      const birthdayNotReached =
+        today.getMonth() < month ||
+        (today.getMonth() === month && today.getDate() < day);
+
+      if (birthdayNotReached) {
+        age--;
+      }
+
+      return age;
+    }
+
+    // Birth date: 2 May 2000.
+    const ageElement = document.getElementById("age");
+
+    if (ageElement) {
+      ageElement.textContent =
+        calculateAge(2000, 4, 2) + " سنة";
+    }
+  </script>
+
+</body>
+</html>
